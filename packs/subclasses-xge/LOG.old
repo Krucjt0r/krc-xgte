@@ -1,0 +1,8 @@
+2026/02/01-12:12:11.646 5134 Recovering log #890
+2026/02/01-12:12:11.653 5134 Delete type=0 #890
+2026/02/01-12:12:11.653 5134 Delete type=3 #888
+2026/02/01-12:43:24.414 6520 Level-0 table #895: started
+2026/02/01-12:43:24.414 6520 Level-0 table #895: 0 bytes OK
+2026/02/01-12:43:24.416 6520 Delete type=0 #893
+2026/02/01-12:43:24.420 6520 Manual compaction at level-0 from '!folders!IYLN5yjBdObEusRm' @ 72057594037927935 : 1 .. '!items.effects!i3AbLjf3DkDPxXwV.lLiZ0w8fRA6wDKd2' @ 0 : 0; will stop at (end)
+2026/02/01-12:43:24.420 6520 Manual compaction at level-1 from '!folders!IYLN5yjBdObEusRm' @ 72057594037927935 : 1 .. '!items.effects!i3AbLjf3DkDPxXwV.lLiZ0w8fRA6wDKd2' @ 0 : 0; will stop at (end)

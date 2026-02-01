@@ -1,0 +1,8 @@
+2026/02/01-12:12:11.561 4cec Recovering log #889
+2026/02/01-12:12:11.570 4cec Delete type=0 #889
+2026/02/01-12:12:11.570 4cec Delete type=3 #887
+2026/02/01-12:43:24.409 6520 Level-0 table #894: started
+2026/02/01-12:43:24.409 6520 Level-0 table #894: 0 bytes OK
+2026/02/01-12:43:24.411 6520 Delete type=0 #892
+2026/02/01-12:43:24.411 6520 Manual compaction at level-0 from '!items!0ts18G993YmH61HT' @ 72057594037927935 : 1 .. '!items.effects!oX77VxuzGMhmaCZn.l8wxBIU578FfMWx0' @ 0 : 0; will stop at (end)
+2026/02/01-12:43:24.411 6520 Manual compaction at level-1 from '!items!0ts18G993YmH61HT' @ 72057594037927935 : 1 .. '!items.effects!oX77VxuzGMhmaCZn.l8wxBIU578FfMWx0' @ 0 : 0; will stop at (end)

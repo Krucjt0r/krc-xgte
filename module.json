@@ -1,0 +1,78 @@
+{
+  "id": "krc-xgte",
+  "title": "Krucjator Xanathar's Guide to Everything",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "12",
+    "verified": "15"
+  },
+  "authors": [
+    {
+      "name": "Krucjator",
+      "flags": {}
+    }
+  ],
+  "packs": [
+    {
+      "name": "feats-xge",
+      "label": "Feats XGE",
+      "path": "packs/feats-xge",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "dnd5e",
+      "flags": {}
+    },
+    {
+      "name": "spell-list-xge",
+      "label": "Spell List XGE",
+      "path": "packs/spell-list-xge",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "dnd5e",
+      "flags": {}
+    },
+    {
+      "name": "spells-xge",
+      "label": "Spells XGE",
+      "path": "packs/spells-xge",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "dnd5e",
+      "flags": {}
+    },
+    {
+      "name": "subclasses-xge",
+      "label": "Subclasses XGE",
+      "path": "packs/subclasses-xge",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "dnd5e",
+      "flags": {}
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Xanathar's Guide to Everything",
+      "sorting": "a",
+      "packs": [
+        "feats-xge",
+        "spell-list-xge",
+        "spells-xge",
+        "subclasses-xge"
+      ],
+      "color": "#8c2908"
+    }
+  ]
+}
